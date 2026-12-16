@@ -61,3 +61,13 @@ Ola faces high driver attrition. Acquiring a new driver costs more than retainin
 
 ---
 
+## 📓 Notebook & Full Report
+
+- **Jupyter Notebook**: [./notebooks/](./notebooks/loantap_analysis.ipynb)
+- **PDF Report**: [./reports/](./reports/loantap_analysis.pdf)
+
+---
+
+**Author:** Amit Narendra Adikane  
+**GitHub:** [amitadikane](https://github.com/amitadikane)  
+**LinkedIn:** [amit-adikane](https://www.linkedin.com/in/amit-adikane-4060a91b1/)
